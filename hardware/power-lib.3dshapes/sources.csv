@@ -1,0 +1,25 @@
+Footprint,Model,Source,Source file
+1245HC,${KIPRJMOD}/power-lib.3dshapes/1245HC.step,Simplified geometry,
+CSBX1809,${KIPRJMOD}/power-lib.3dshapes/CSBX1809.step,Simplified geometry,
+CSS2H-2512R,${KIPRJMOD}/power-lib.3dshapes/CSS2H-2512R.step,Simplified geometry,
+DGX0019,${KIPRJMOD}/power-lib.3dshapes/DGX0019.step,EasyEDA C17558994 TPS48111LQDGXRQ1,https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/24e8cd659b544bce89d79185dd5342a9
+DLF162500LT-5028A1,${KIPRJMOD}/power-lib.3dshapes/DLF162500LT-5028A1.step,EasyEDA C531364 DLF162500LT-5028A1,https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/e3228edb451b4c998113894ec9b07f83
+D_0402_1005Metric,${KIPRJMOD}/power-lib.3dshapes/D_0402_1005Metric.step,EasyEDA C5139352 SESD0402X1BN-0010-098_C5139352,https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/564eeda4735641eaa95a220870d81ef3
+Infineon_PG-HDSOP-16,${KIPRJMOD}/power-lib.3dshapes/Infineon_PG-HDSOP-16.step,EasyEDA C20191624 IPTC012N06NM5ATMA1,https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/38071491bce941ff8660d90e0259c833
+Molex_200528-0200_1x20-1MP_P1.00mm_Horizontal,${KIPRJMOD}/power-lib.3dshapes/Molex_200528-0200.step,Simplified geometry,
+RDF0022A,${KIPRJMOD}/power-lib.3dshapes/RDF0022A.step,EasyEDA C7125816 TPSM63610RDFR,https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/14c236a215744a9dacb19c383447a557
+RHA0036D,${KIPRJMOD}/power-lib.3dshapes/RHA0036D.step,Simplified geometry,
+RQL0029A,${KIPRJMOD}/power-lib.3dshapes/RQL0029A.step,Simplified geometry,
+RRV0036A,${KIPRJMOD}/power-lib.3dshapes/RRV0036A.step,EasyEDA C19272232 BQ25756RRVR,https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/3050ce87e30e41f7be9da0b2df247c01
+SRP1770CC,${KIPRJMOD}/power-lib.3dshapes/SRP1770CC.step,Simplified geometry,
+STPS20M100SG,${KIPRJMOD}/power-lib.3dshapes/STPS20M100SG.step,EasyEDA C969989 STPS20M100SG-TR,https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/6c99aa8ad47149d3896a1880891bc000
+ST_UFBGA-129_7x7mm_Layout13x13_P0.5mm,${KIPRJMOD}/power-lib.3dshapes/ST_UFBGA-129_7x7mm_Layout13x13_P0.5mm.step,EasyEDA C3606945 STM32WB55VGQ6_C3606945,https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/656b22aaf6a343cabbd44c0e99357add
+Texas_DDF0008A_SOT-8_1.6x2.9mm_P0.65mm,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-8.step,KiCad package equivalent,Package_TO_SOT_SMD.3dshapes/SOT-23-8.step
+Texas_RGV0016A_VQFN-16-1EP_4x4mm_P0.65mm_EP2.1x2.1mm,${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-16-1EP_4x4mm_P0.65mm_EP2.1x2.1mm.step,KiCad package equivalent,Package_DFN_QFN.3dshapes/QFN-16-1EP_4x4mm_P0.65mm_EP2.1x2.1mm.step
+Texas_RUK0020B_WQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm,${KIPRJMOD}/power-lib.3dshapes/Texas_RUK0020B_WQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm.step,EasyEDA C43131250 TPD4S480RUKR_C43131250,https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/71760926877f42c6b0f5954e672bfe89
+VQFN-32-1EP_4x4mm_P0.4mm_EP2.8x2.8mm,${KIPRJMOD}/power-lib.3dshapes/VQFN-32-1EP_4x4mm_P0.4mm_EP2.8x2.8mm.step,EasyEDA C42166327 TPS26750SRSMR_C42166327,https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/6dd4b697c6114e499488df6aa2ee6458
+WE-XHMI_1010,${KIPRJMOD}/power-lib.3dshapes/WE-XHMI_1010.step,Simplified geometry,
+WSLP3921,${KIPRJMOD}/power-lib.3dshapes/WSLP3921.step,EasyEDA C55591767 EB390M50PCF7T,https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/8a5ccc615ac34cc7adc2449c50a9990a
+XT30PW-F_P1_Positive,${KIPRJMOD}/power-lib.3dshapes/XT30PW-F_P1_Positive.step,EasyEDA C2913282 XT30PW-F,https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/f3d657cfcaff41f2be4579c3731b36da
+XT30PW-M_P1_Positive,${KIPRJMOD}/power-lib.3dshapes/XT30PW-M_P1_Positive.step,EasyEDA C431092 XT30PW-M,https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/e77feef212b049b282510c84513c2e01
+XT90PW-M_P1_Positive,${KIPRJMOD}/power-lib.3dshapes/XT90PW-M_P1_Positive.step,EasyEDA C3040689 XT90PW-M.G.Y,https://modules.easyeda.com/qAxj6KHrDKw4blvCG8QJPs7Y/cfb07868ff754c3796f0fffc070aec2d
